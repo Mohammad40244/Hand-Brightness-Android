@@ -8,8 +8,8 @@ Hand Brightness allows users to control their phone's system-wide screen brightn
 
 Simply open or close your hand in front of the camera to adjust brightness, even while using other applications.
 ## Screenshots
-![Uploading app.png…]()
-![Uploading app3.png…]()
+<img width="1254" height="1254" alt="app" src="https://github.com/user-attachments/assets/33a1e6a0-808c-4cb5-8464-d03b9fa9c183" />
+<img width="941" height="1672" alt="app3" src="https://github.com/user-attachments/assets/3bd850ee-52c0-4f09-8135-e3e091540f74" />
 
 ## Features
 
