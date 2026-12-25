@@ -7,6 +7,9 @@ Touch-free screen brightness control using real-time hand gestures and computer 
 Hand Brightness allows users to control their phone's system-wide screen brightness without physically touching the screen.
 
 Simply open or close your hand in front of the camera to adjust brightness, even while using other applications.
+## Screenshots
+![Uploading app.png…]()
+![Uploading app3.png…]()
 
 ## Features
 
